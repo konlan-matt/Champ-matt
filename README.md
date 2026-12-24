@@ -52,8 +52,8 @@ Outside high-income countries, award records come from a handful of large nation
 
 | File | What it does |
 |---|---|
-| `pilot_openalex_queries.R` | Count queries that reproduce every figure above. No API key needed; about 35 requests and about a minute to run. |
-| `pilot_download_awards.R` | Downloads all health awards from funders in low- and middle-income countries, flattens the nested records, writes `data/health_awards_lmic_funders.parquet` and summarises it with DuckDB SQL. |
+| `pilot_openalex_code_konlan.R` | Count queries that reproduce every figure above. No API key needed; about 35 requests and about a minute to run. |
+| `pilot_download_awards_konlan.R` | Downloads all health awards from funders in low- and middle-income countries, flattens the nested records, writes `data/health_awards_lmic_funders.parquet` and summarises it with DuckDB SQL. |
 | `data/` | Created by `pilot_download_awards.R`: the full award records as Parquet (not tracked by git). |
 | `results/` | Summary tables from the latest download run, saved by `pilot_download_awards.R` as CSV files and one Excel workbook (`awards_summaries.xlsx`): run information, overall coverage, coverage by country, top funders and record provenance. Tracked by git, so the results can be seen without running the code. |
 
