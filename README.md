@@ -93,8 +93,8 @@ Never commit `.Renviron` or your key.
 From the repository root:
 
 ```r
-source("pilot_openalex_queries.R")   # prints the figures in the table above
-source("pilot_download_awards.R")    # downloads, stores and summarises award records
+source("pilot_openalex_code_konlan.R")   # prints the figures in the table above
+source("pilot_download_awards_konlan.R")    # downloads, stores and summarises award records
 ```
 
 `pilot_download_awards.R` prints:
