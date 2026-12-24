@@ -8,7 +8,7 @@ Pilot code for a proposal to the OpenAlex call for a [global landscape analysis 
 1. **What open funding data already reveal, and where they are thin**, using counts from the live OpenAlex API (`pilot_openalex_code_konlan.R`).
 2. **A data pipeline that scales**: it downloads award records page by page, flattens them, stores them as Parquet and queries them with DuckDB (`pilot_download_awards_konlan.R`).
 
-## Key findings (live API, 10 December 2026)
+## Key findings (live API, 24 December 2026)
 
 "Health" means an award or work whose main topic is in the OpenAlex Health Sciences domain. Income groups are the World Bank's current classification of the funder's (or author's) country.
 
@@ -34,7 +34,7 @@ Two lessons for a funding landscape:
 - **Award records alone hide funders in lower-income countries; publications reveal them.** Money, award counts and funded outputs therefore need to be measured side by side.
 - **Funding metadata need checking.** For example, all 12 health awards credited to South African funders are US federal sub-awards (provenance `usaspending_subaward`). An uncritical analysis would count them as South African funding.
 
-## Pipeline run (full download, 10 December 2026)
+## Pipeline run (full download, 24 December 2026)
 
 | Measure | Value |
 |---|---|
