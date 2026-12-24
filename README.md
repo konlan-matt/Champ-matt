@@ -5,8 +5,8 @@ Reproducible code and documentation for analysing the global health research fun
 
 Pilot code for a proposal to the OpenAlex call for a [global landscape analysis of health research funding](https://blog.openalex.org/call-for-proposals-health-research-funding-landscape/) (December 2026). It shows two things:
 
-1. **What open funding data already reveal, and where they are thin**, using counts from the live OpenAlex API (`pilot_openalex_queries.R`).
-2. **A data pipeline that scales**: it downloads award records page by page, flattens them, stores them as Parquet and queries them with DuckDB (`pilot_download_awards.R`).
+1. **What open funding data already reveal, and where they are thin**, using counts from the live OpenAlex API (`pilot_openalex_code_konlan.R`).
+2. **A data pipeline that scales**: it downloads award records page by page, flattens them, stores them as Parquet and queries them with DuckDB (`pilot_download_awards_konlan.R`).
 
 ## Key findings (live API, 10 December 2026)
 
