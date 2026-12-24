@@ -129,7 +129,7 @@ The scripts were developed by the author,with the help of an AI. All figures wer
 
 - **OpenAlex** (<https://openalex.org>): data released under CC0.
 - **World Bank country classifications** (<https://data.worldbank.org>): CC BY 4.0.
-- **Code:** MIT licence (see `LICENSE (yet to be done)`).
+- **Code:** MIT licence (see `LICENSE`).
 
 ## Citation
 
